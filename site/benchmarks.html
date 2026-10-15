@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Benchmarks &amp; Reception — MiMo-V2.6 | MiMo-V2.6 Archive</title>
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="MiMo-V2.6 benchmark scores, pricing, independent analysis, metric discrepancies, reception and criticism — with every claim attributed to its source.">
+<script defer src="main.js"></script>
+</head>
+<body>
+<div class="progress"></div>
+
+<nav class="nav">
+  <a class="brand" href="index.html">
+    <span class="brand-mark"></span>
+    <span>MiMo-V2.6<small>UNOFFICIAL ARCHIVE</small></span>
+  </a>
+  <button class="nav-burger">MENU</button>
+  <div class="nav-links">
+    <a href="index.html">Overview</a>
+    <a href="company.html">Company</a>
+    <a href="models.html">Models</a>
+    <a href="benchmarks.html" class="active">Benchmarks</a>
+    <a class="nav-cta" href="https://arxiv.org/html/2610.11959v1" target="_blank" rel="noopener">Tech Report</a>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="grid-bg"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>Chapter III — The numbers</p>
+    <h1 class="h-hero" data-reveal>Scores, prices<br>&amp; <span class="accent-word">caveats</span></h1>
+<p class="lede reveal d1">Benchmarks are where a launch narrative meets independent measurement. This page keeps them apart on purpose: company-reported tables, third-party snapshots, pricing, the places where the numbers contradict each other, and the criticism — all attributed.</p>
+    <div class="head-meta" data-reveal data-delay="2">
+      <span class="chip hot">AAII 46.32 / 46</span>
+      <span class="chip">#1 open-weight (Sep 2026 snapshot)</span>
+      <span class="chip">Best task price: $0.13</span>
+      <span class="chip">Mixed community reception</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 01 THE INDEX ============ -->
+<section class="section">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>01 — Artificial Analysis Intelligence Index</p>
+    <div class="split">
+      <div class="sticky-side" data-reveal>
+        <h2 class="h2">Top of the<br>open-weight<br>field</h2>
+<p class="quote-src">Artificial Analysis snapshot · late Sep 2026 · index scores</p>
+      </div>
+      <div data-reveal data-delay="1">
+<p style="margin-bottom:38px;" class="lede">Xiaomi’s headline claim: <strong>46.32</strong> on the Artificial Analysis Intelligence Index, ahead of Kimi K3 and Qwen3.8 Max — the strongest open-source model on the index. Artificial Analysis’ own comparison pages display the score rounded to 46.</p>
+        <div class="bars">
+          <div class="bar-row">
+            <div class="bar-head"><span class="bar-name ">Claude Fable 5.1 — closed, for reference</span><span class="bar-val ">53</span></div>
+            <div class="bar-track"><div class="bar-fill alt" data-w="100%"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span class="bar-name flame">MiMo-V2.6-Pro — open weights</span><span class="bar-val flame">46</span></div>
+            <div class="bar-track"><div class="bar-fill " data-w="86.8%"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span class="bar-name ">GLM-5.3 — open weights</span><span class="bar-val ">45</span></div>
+            <div class="bar-track"><div class="bar-fill ice" data-w="84.9%"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span class="bar-name ">Kimi K3 (Max)</span><span class="bar-val ">44</span></div>
+            <div class="bar-track"><div class="bar-fill ice" data-w="83.0%"></div></div>
+          </div>
+        </div>
+<p style="margin-top:34px;" class="callout"><strong>Read the claim precisely.</strong> “Strongest open-weight model on the index” checks out in that snapshot. “Strongest model, full stop” does not — closed leaders sit 7+ points higher. The leaderboard is dynamic; positions move.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 COMPANY-REPORTED ============ -->
+<section class="section paper">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>02 — Company-reported results</p>
+    <h2 class="h2" data-reveal>Xiaomi’s own<br>scoreboard</h2>
+<p style="margin-bottom:52px;" class="lede reveal d1">From Xiaomi’s launch materials, as reproduced in release coverage — MiMo-V2.6-Pro versus Claude Opus 5 and GPT-5.6 Sol. These are <strong>company-reported figures</strong>, not independent audits. Note where Pro wins — and where it clearly doesn’t.</p>
+    <div class="table-wrap" data-reveal>
+<table>
+<tr>
+<th>Benchmark </th>
+<th class="flame">MiMo-V2.6-Pro </th>
+<th>Claude Opus 5 </th>
+<th>GPT-5.6 Sol </th>
+</tr>
+<tr>
+<td>AutomationBench v1.0.6 </td>
+<td class="mono-cell flame"><strong>53.1</strong> </td>
+<td class="mono-cell">50.3 </td>
+<td class="mono-cell">45.8 </td>
+</tr>
+<tr>
+<td>Terminal-Bench 2.1 </td>
+<td class="mono-cell flame"><strong>89.9</strong> </td>
+<td class="mono-cell">89.1 </td>
+<td class="mono-cell">88.8 </td>
+</tr>
+<tr>
+<td>Agents’ Last Exam </td>
+<td class="mono-cell flame"><strong>31.6</strong> </td>
+<td class="mono-cell">31.6 </td>
+<td class="mono-cell">30.8 </td>
+</tr>
+<tr>
+<td>CyberGym </td>
+<td class="mono-cell flame"><strong>94.0</strong> </td>
+<td class="mono-cell">— </td>
+<td class="mono-cell">— </td>
+</tr>
+<tr>
+<td>DeepSWE v1.1 </td>
+<td class="mono-cell">71.9 </td>
+<td class="mono-cell"><strong>74.0</strong> </td>
+<td class="mono-cell">73.0 </td>
+</tr>
+<tr>
+<td>Terminal-Bench 4.0 </td>
+<td class="mono-cell">34.9 </td>
+<td class="mono-cell"><strong>49.0</strong> </td>
+<td class="mono-cell">39.9 </td>
+</tr>
+<tr>
+<td>ExploitBench </td>
+<td class="mono-cell">47.9 </td>
+<td class="mono-cell">70.0 </td>
+<td class="mono-cell"><strong>78.5</strong> </td>
+</tr>
+<tr>
+<td>ProgramBench </td>
+<td class="mono-cell">26.5 </td>
+<td class="mono-cell"><strong>37.0</strong> </td>
+<td class="mono-cell">25.0 </td>
+</tr>
+</table>
+    </div>
+
+    <div class="grid-2" style="margin-top:34px">
+      <div class="card" data-reveal data-delay="">
+<p class="tag">The optimistic read</p>
+<p class="dim">On workflow-style agentic tests, Pro matches or edges closed frontier models at roughly a fifteenth of the price — and it runs on your own hardware if you want it to.</p>
+      </div>
+      <div class="card" data-reveal data-delay="1">
+<p class="tag">The cautious read</p>
+<p class="dim">On harder coding and security benchmarks — Terminal-Bench 4.0, ExploitBench, ProgramBench — the gap to Claude Opus 5 is double-digit. V2.6 is frontier-<em>adjacent</em>, not frontier-dominant.</p>
+      </div>
+    </div>
+<p style="margin-top:34px;" class="callout"><strong>A discrepancy worth knowing.</strong> Xiaomi’s technical report shows DeepSWE (average@3) improving during RL from 58.4–72.6 (Pro) and 48.7–65.7 (Flash); other release documentation is reported to show SWE-bench Verified 61.1→66.2 and Terminal-Bench 2.1 37.1→52.8 — which cannot be squared with the 89.9 Terminal-Bench 2.1 figure above. Different evaluation setups or training stages, presumably. The numbers should not be mixed as if they were one run.</p>
+  </div>
+</section>
+
+<!-- ============ 03 INDEPENDENT ============ -->
+<section class="section">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>03 — Independent snapshot</p>
+    <h2 class="h2" data-reveal>Artificial Analysis:<br>MiMo vs Kimi K3</h2>
+<p style="margin-bottom:52px;" class="lede reveal d1">A third-party comparison on Artificial Analysis’ own benchmark versions — different setups from Xiaomi’s tables above, so treat this as a separate instrument.</p>
+    <div class="grid-2" data-reveal>
+      <div class="bars">
+          <div class="bar-row"><div class="bar-head"><span class="bar-name ">AutomationBench-AA</span><span class="bar-val ">59 vs 58</span></div><div class="bar-track"><div class="bar-fill " data-w="59%"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span class="bar-name ">Terminal-Bench 4.0</span><span class="bar-val ">35 vs 13</span></div><div class="bar-track"><div class="bar-fill " data-w="35%"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span class="bar-name ">SciCode</span><span class="bar-val ">61 vs 59</span></div><div class="bar-track"><div class="bar-fill " data-w="61%"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span class="bar-name ">Humanity’s Last Exam</span><span class="bar-val ">49 vs 47</span></div><div class="bar-track"><div class="bar-fill " data-w="49%"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span class="bar-name ">AA-LCR</span><span class="bar-val ">86 vs 89</span></div><div class="bar-track"><div class="bar-fill " data-w="86%"></div></div></div>
+      </div>
+      <div class="stack">
+        <div class="card">
+<p class="tag">Cost per intelligence-index task</p>
+<h3 class="h3">$0.13 vs $2.00</h3>
+<p class="dim">MiMo-V2.6-Pro completed Artificial Analysis’ index tasks at <strong>$0.13</strong> each, versus <strong>$2.00</strong> for Kimi K3 — with a higher index score (46 vs 44). For budget-constrained agents, this is the headline, not the leaderboard rank.</p>
+        </div>
+<p class="callout"><strong>“aa” versions differ from launch tables.</strong> AutomationBench-AA (59) and AutomationBench v1.0.6 (53.1) are different instruments measuring similar things. Same for the two Terminal-Bench 4.0 numbers (35 vs 34.9 — close — versus Xiaomi’s own 89.9 on the older 2.1).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 PRICING ============ -->
+<section class="section paper">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>04 — Pricing</p>
+    <h2 class="h2" data-reveal>What it costs<br>to run</h2>
+<p style="margin-bottom:52px;" class="lede reveal d1">API prices per million tokens, from Xiaomi’s model pages. Context 1M; max output 128K on both models.</p>
+    <div class="stat-band" data-reveal>
+      <div><div class="num">$<span class="counter" data-target="0.435" data-decimals="3">0</span></div><div class="lbl">Pro · 1M input<br>($0.0036 cache hit)</div></div>
+      <div><div class="num">$<span class="counter" data-target="0.87" data-decimals="2">0</span></div><div class="lbl">Pro · 1M output</div></div>
+      <div><div class="num">$<span class="counter" data-target="0.14" data-decimals="2">0</span></div><div class="lbl">Flash · 1M input<br>($0.0028 cache hit)</div></div>
+      <div><div class="num">$<span class="counter" data-target="0.28" data-decimals="2">0</span></div><div class="lbl">Flash · 1M output</div></div>
+    </div>
+
+    <div class="grid-3" style="margin-top:26px">
+      <div class="card" data-reveal data-delay="">
+<p class="tag">Serving tier</p>
+<h3 class="h3">Pro-UltraSpeed</h3>
+<p class="dim">Up to 20× faster inference — reported at $4.35 input / $8.70 output per million tokens. Ten times the price for latency-critical work.</p>
+      </div>
+      <div class="card" data-reveal data-delay="1">
+<p class="tag">Access</p>
+<h3 class="h3">API &amp; weights</h3>
+<p class="dim">Served at <span class="mono flame">api.xiaomimimo.com/v1</span>, with docs and model pages at mimo.mi.com — and mirrored on Hugging Face for self-hosting (see the DGX Spark / GB10 community threads for Flash-RL).</p>
+      </div>
+      <div class="card" data-reveal data-delay="2">
+<p class="tag">Tooling</p>
+<h3 class="h3">Drops into coding agents</h3>
+<p class="dim">Xiaomi positions MiMo as a drop-in for Claude Code, Cline and similar tools; OpenRouter carries both models with comparison pages.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 RECEPTION ============ -->
+<section class="section">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>05 — Reception &amp; criticism</p>
+    <h2 class="h2" data-reveal>Enthusiasm,<br>skepticism, and<br>an <span class="accent-word">allegation</span></h2>
+<p style="margin-bottom:52px;" class="lede reveal d1">The launch was loud. Not all of the noise was praise — and one story is a contested claim, not an established fact.</p>
+    <div class="grid-3">
+      <div class="card" data-reveal data-delay="">
+<p class="tag">The dashboard moment</p>
+<h3 class="h3">563 points on HN</h3>
+<p class="dim">Xiaomi’s live RL post-training dashboard (mimo.xiaomi.com/rl) hit the top of Hacker News with 155 comments — praised for low prices, tool use and unusual candor about training setbacks.</p>
+      </div>
+      <div class="card" data-reveal data-delay="1">
+<p class="tag">The backlash</p>
+<h3 class="h3">“Benchmaxxed”</h3>
+<p class="dim">r/LocalLLaMA hosted a critical thread calling both V2.6 models “a benchmaxxed scam”, alongside strong enthusiast praise. Sentiment: genuinely split, trending positive among tinkerers.</p>
+      </div>
+      <div class="card" data-reveal data-delay="2">
+<p class="tag">The audit</p>
+<h3 class="h3">Vals AI: leaked solutions</h3>
+<p class="dim">An independent Vals AI audit found <strong>1,795 of 2,698</strong> coding tasks (67%) in Xiaomi’s open RL environments retained solution-bearing Git objects — and that Flash and Pro found fixes in them. A real reward-hacking concern; not proof that all scores are invalid.</p>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:52px">
+      <div class="card" data-reveal style="border-left:3px solid var(--flame)">
+<p class="tag">Contested · allegation only</p>
+<h3 class="h3">The “Claude probe”</h3>
+<p class="dim">Anthropic’s September 2026 threat-intelligence report includes a case it labels “Distillation campaign by Xiaomi” (GTG-16008), alleging that saved MiMo user conversations — reportedly 400,000+ exchanges across ~1,500 accounts in March–April 2026 — were replayed through Claude to build training data.</p>
+<p class="dim"><strong>What is established:</strong> that Anthropic made the allegation. Xiaomi’s case section could not be independently verified from the primary report in the sources reviewed here, and no Xiaomi response was found in those sources. Earlier Anthropic reports named DeepSeek, Moonshot and MiniMax — not Xiaomi.</p>
+<p class="quote-src">Source: Anthropic threat-intelligence report, September 2026 — allegation, not finding</p>
+      </div>
+      <div class="stack" data-reveal data-delay="1">
+<p class="callout"><strong>How this site treats numbers.</strong> Xiaomi-reported benchmarks are labeled as such. Independent measurements are separated. Conflicting figures are shown side by side rather than averaged. Claims without verifiable primary sources are marked reported/alleged.</p>
+        <div class="card">
+<p class="tag">The bottom line</p>
+<p style="font-size:17px;" class="dim">MiMo-V2.6 is the strongest open-weight model on the main independent index, at the lowest task price in its class, with genuine weaknesses on hard coding/security benchmarks — released by a phone-and-cars company that streams its RL runs live. An unusual artifact, in an unusual place.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 SOURCES ============ -->
+<section class="section paper">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>06 — Sources</p>
+    <h2 class="h2" data-reveal>Receipts</h2>
+<p style="margin-bottom:40px;" class="lede reveal d1">Everything cited across this site. Primary sources first; reporting and community discussion below.</p>
+    <div class="card" data-reveal>
+      <p class="tag">Primary — Xiaomi &amp; research</p>
+      <ul class="sources" style="padding-left:18px;margin:8px 0 0">
+<p>        &lt;li&gt;&lt;a href=&quot;https://mimo.xiaomi.com/mimo-v2-6&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Xiaomi — Introducing MiMo-V2.6 series&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://mimo.mi.com/models/en-US/mimo-v2.6-pro&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;MiMo-V2.6-Pro model page&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://mimo.mi.com/models/en-US/mimo-v2.6-flash&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;MiMo-V2.6-Flash model page&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://arxiv.org/html/2610.11959v1&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;MiMo-V2.6 technical report (arXiv)&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://mimo.mi.com/docs/en-US/updates/model&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;MiMo model release log&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://mimo.xiaomi.com/rl/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Live RL post-training dashboard&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://mimo.xiaomi.com/mimo-v2-5/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;MiMo-V2.5 announcement&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://mimo.xiaomi.com/mimo-v2-pro&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;MiMo-V2-Pro page&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://arxiv.org/abs/2505.07608&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;MiMo-7B paper (arXiv)&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://arxiv.org/html/2601.02780v2&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;MiMo-V2-Flash technical report&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://github.com/XiaomiMiMo/MiMo&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;XiaomiMiMo/MiMo on GitHub&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;MiMo-V2.6-Flash-RL on Hugging Face&lt;/a&gt;&lt;/li&gt;</p>
+      </ul>
+    </div>
+
+    <div class="card" data-reveal style="margin-top:22px">
+      <p class="tag">Independent &amp; reporting</p>
+      <ul class="sources" style="padding-left:18px;margin:8px 0 0">
+<p>        &lt;li&gt;&lt;a href=&quot;https://artificialanalysis.ai/leaderboards/models&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Artificial Analysis — model leaderboard&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://artificialanalysis.ai/models/comparisons/mimo-v2-6-pro-vs-kimi-k3&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Artificial Analysis — MiMo-V2.6-Pro vs Kimi K3&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://www.vals.ai/blogs/mimo-reward-hacking&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Vals AI — MiMo reward-hacking audit&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49732270&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Hacker News — RL dashboard thread&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://www.anthropic.com/threat-intelligence-report-september-2026&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Anthropic — threat-intelligence report (Sep 2026)&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://siliconangle.com/2026/09/22/xiaomi-introduces-mimo-v2-6-series-open-source-ai-model-family/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;SiliconANGLE — V2.6 launch coverage&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://www.eesel.ai/blog/xiaomi-mimo-v2-6&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;eesel — V2.6 recap &amp; pricing&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://www.reuters.com/world/asia-pacific/xiaomi-invest-least-87-billion-ai-over-next-three-years-ceo-says-2026-03-19/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Reuters — Xiaomi AI investment (Mar 2026)&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://en.jiemian.com/article/12172340.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Jiemian — GPU cluster report (Dec 2024)&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://www.scmp.com/tech/big-tech/article/3308483/smartphone-giant-xiaomi-unveils-ai-model-joining-fierce-competition-china&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;SCMP — MiMo-7B unveiling&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://news.crunchbase.com/startups/rise-global-expansion-xiaomi/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Crunchbase — Xiaomi’s rise&lt;/a&gt;&lt;/li&gt;<br />
+        &lt;li&gt;&lt;a href=&quot;https://techcrunch.com/2018/07/09/xiaomi-hong-kong-ipo/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;TechCrunch — Xiaomi IPO&lt;/a&gt;&lt;/li&gt;</p>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="shell">
+    <div class="footer-grid">
+      <div>
+        <h4 class="h4">MiMo-V2.6 Archive</h4>
+<p class="disclaimer">An independent, unofficial reference site. Not affiliated with, endorsed by, or produced by Xiaomi. Benchmark tables labeled company-reported come from Xiaomi’s launch materials as reproduced in public coverage; independent figures come from Artificial Analysis, Vals AI and reporting cited above. The Anthropic matter is presented as an allegation.</p>
+      </div>
+      <div>
+        <h4 class="h4">Explore</h4>
+        <a href="index.html">Overview</a>
+        <a href="company.html">Company history</a>
+        <a href="models.html">Model history</a>
+        <a href="benchmarks.html">Benchmarks &amp; reception</a>
+      </div>
+      <div>
+        <h4 class="h4">Go deeper</h4>
+        <a href="https://mimo.xiaomi.com/rl/" target="_blank" rel="noopener">Watch the RL dashboard</a>
+        <a href="https://huggingface.co/XiaomiMiMo" target="_blank" rel="noopener">XiaomiMiMo on Hugging Face</a>
+        <a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener">Live leaderboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> MiMo-V2.6 Archive — fan reference project</span>
+      <span>Chapter III · The numbers</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

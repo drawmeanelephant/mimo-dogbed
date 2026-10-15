@@ -1,0 +1,97 @@
+{
+  "head_lede": "p(lede reveal d1). From a dense 7B reasoning model to trillion-scale omnimodal mixtures-of-experts — four generations, each with a distinct bet on what a model should be good at. Below: every release, what made it tick, and how the family grew.",
+
+  "timeline": [
+    {
+      "cls": "",
+      "date": "30 Apr 2025 · paper 12 May 2025",
+      "title": "h3(h3). MiMo-7B — the reasoning seed",
+      "body": "Xiaomi’s first MiMo-branded model: a dense 7B trained from scratch with reasoning as the goal. Pretraining on ~25 trillion tokens with a three-stage data mix, a multi-token-prediction objective, then reinforcement learning on 130,000 verifiable math and programming problems. Four checkpoints shipped together — a public experiment in post-training routes.",
+      "pills": ["Dense 7B", "25T pretrain tokens", "Verifiable RL"]
+    },
+    {
+      "cls": "",
+      "date": "16 Dec 2025 · updates 12 Jan &amp; 4 Feb 2026",
+      "title": "h3(h3). MiMo-V2-Flash — sparse, fast, agentic",
+      "body": "The scale jump: *309B total / 15B active* sparse MoE, native 32K context extended to 256K, hybrid attention (1 global layer per 5 sliding-window layers, 128-token window) and three MTP layers for speculative decoding — advertised at 2.5–3.7× faster inference. 73.4% SWE-Bench Verified at launch; the February update pushed thinking-mode SWE-Bench Verified to 78.6 and tool-call success from 64% to 97%.",
+      "pills": ["309B / 15B MoE", "Hybrid attention", "MTP decoding"]
+    },
+    {
+      "cls": "",
+      "date": "18 Mar 2026",
+      "title": "h3(h3). MiMo-V2-Pro — the agent flagship",
+      "body": "An agent-focused foundation model: *1T+ total / 42B active*, up to 1M context. Notably, Xiaomi’s model page identifies the anonymous OpenRouter model “Hunter Alpha” as an early internal test build of V2-Pro — frontier-model shadow launches, community sleuthing included.",
+      "pills": ["1T / 42B", "1M context", "aka “Hunter Alpha”"]
+    },
+    {
+      "cls": "",
+      "date": "22–23 Apr 2026",
+      "title": "h3(h3). MiMo-V2.5 & V2.5-Pro — perception arrives",
+      "body": "Multimodality becomes native: in-house *visual and audio encoders* connected through projectors on top of the V2-Flash hybrid-attention backbone. V2.5 (310B/15B) trained on 48 trillion tokens; V2.5-Pro at 1T/42B. Context stretched during training from 32K → 256K → *1M tokens*. Weights, tokenizer and model card open-sourced.",
+      "pills": ["Vision + audio encoders", "48T tokens", "256K → 1M"]
+    },
+    {
+      "cls": "hot",
+      "date": "21–22 Sep 2026",
+      "title": "h3(h3). MiMo-V2.6 Pro & Flash — the open frontier",
+      "body": "Both tiers go fully omnimodal (text, image, video, audio in — text out) with 1M context and 128K max output. Pro reaches *1.02T / 42B*; Flash keeps the efficient *309B / 15B* shape. Open weights (reported MIT), a *Pro-UltraSpeed* serving tier up to 20× faster, and a live RL post-training dashboard. Full detail on the \"overview\":index.html#release and \"benchmarks\":benchmarks.html pages.",
+      "pills": ["Omnimodal × 2 tiers", "1.02T / 42B", "Open weights"]
+    }
+  ],
+
+  "seed_quote_src": "p(quote-src). Reported at launch: MiMo-7B-RL surpasses OpenAI o1-mini on cited evaluations",
+  "seed_lede": "p(lede). The 2025 consensus said reasoning needed scale. MiMo-7B argued it needed the right training recipe — and verifiable rewards. Its code-reward method graded test cases by difficulty, attacking the sparse-reward problem on hard coding tasks head-on.",
+  "seed_dim": "p(dim). The release was also a research artifact: the arXiv paper (“MiMo: LLM Reasoning”, from the LLM-Core Xiaomi team) and four checkpoints let others compare _RL from base_ against _RL after SFT_ directly. A May 30, 2025 update refreshed the RL checkpoint with expanded SFT data and a longer RL window.",
+  "seed_checkpoints": "|_. Checkpoint |_. Training path |\n|(mono-cell flame). MiMo-7B-Base |The pretrained foundation model |\n|(mono-cell flame). MiMo-7B-SFT |Supervised fine-tuning from Base |\n|(mono-cell flame). MiMo-7B-RL-Zero |RL directly from Base — no SFT stage |\n|(mono-cell flame). MiMo-7B-RL |RL from the SFT model — the headline result |",
+
+  "arch_lede": "p(lede reveal d1){margin-bottom:52px}. From V2-Flash onward, the same architectural instincts recur — spend parameters generously, spend compute sparingly.",
+  "arch_cards": [
+    {
+      "delay": "",
+      "tag": "p(tag). Sparsity",
+      "title": "h3(h3). Mixture-of-Experts at frontier scale",
+      "body": "p(dim). 1.02 trillion parameters exist; only 42 billion fire per token (15B on Flash). The model is huge in memory and cheap in compute — the defining trade of the V2 line."
+    },
+    {
+      "delay": "1",
+      "tag": "p(tag). Attention",
+      "title": "h3(h3). Hybrid sliding-window attention",
+      "body": "p(dim). Five sliding-window layers (128-token window) for every global-attention layer: most of the stack attends locally, paying full attention cost only periodically. KV-cache and long-context cost drop sharply."
+    },
+    {
+      "delay": "",
+      "tag": "p(tag). Decoding",
+      "title": "h3(h3). Multi-token prediction",
+      "body": "p(dim). MTP layers serve as built-in speculative decoding — advertised 2.5–3.7× faster inference on V2-Flash. A training objective that doubles as a serving optimization."
+    },
+    {
+      "delay": "1",
+      "tag": "p(tag). Post-training",
+      "title": "h3(h3). Verifiable RL & multi-teacher distillation",
+      "body": "p(dim). RL on problems with checkable answers (130K of them at 7B scale), then Multi-Teacher On-Policy Distillation (MOPD) — and, at V2.6 scale, RL runs whose training dynamics were published live."
+    }
+  ],
+
+  "specs_lede": "p(lede reveal d1){margin-bottom:52px}. Figures from Xiaomi’s release log, model pages and technical reports. Modalities mean native input support.",
+  "family_table": "|_. Model |_. Released |_. Total params |_. Active |_. Context |_. Input |\n|(mono-cell flame). MiMo-7B |(mono-cell). 30 Apr 2025 |(mono-cell). 7B (dense) |(mono-cell). 7B |(mono-cell). — |(mono-cell). Text |\n|(mono-cell flame). MiMo-V2-Flash |(mono-cell). 16 Dec 2025 |(mono-cell). 309B (MoE) |(mono-cell). 15B |(mono-cell). 32K → 256K |(mono-cell). Text |\n|(mono-cell flame). MiMo-V2-Pro |(mono-cell). 18 Mar 2026 |(mono-cell). 1T+ (MoE) |(mono-cell). 42B |(mono-cell). 1M |(mono-cell). Text |\n|(mono-cell flame). MiMo-V2.5 |(mono-cell). 22 Apr 2026 |(mono-cell). 310B (MoE) |(mono-cell). 15B |(mono-cell). 256K → 1M |(mono-cell). Text + image + video + audio |\n|(mono-cell flame). MiMo-V2.5-Pro |(mono-cell). 23 Apr 2026 |(mono-cell). 1T (MoE) |(mono-cell). 42B |(mono-cell). 1M |(mono-cell). Text + image + video + audio |\n{background:rgba(180,83,10,.08)}. |(mono-cell flame). *MiMo-V2.6-Flash* |(mono-cell). 22 Sep 2026 |(mono-cell). 309B (MoE) |(mono-cell). 15B |(mono-cell). 1M |(mono-cell). Text + image + video + audio |\n{background:rgba(180,83,10,.08)}. |(mono-cell flame). *MiMo-V2.6-Pro* |(mono-cell). 22 Sep 2026 |(mono-cell). 1.02T (MoE) |(mono-cell). 42B |(mono-cell). 1M |(mono-cell). Text + image + video + audio |",
+
+  "note_cards": [
+    {
+      "delay": "",
+      "tag": "p(tag). Naming traps",
+      "body": "p(dim). *MiMo-2.6* and *MiMo-V2.6* are one release. But *MiMo-V2-Flash* (Dec 2025) is a different generation that shares Flash’s 309B/15B shape — easy to confuse when reading model cards."
+    },
+    {
+      "delay": "1",
+      "tag": "p(tag). Also in the release",
+      "body": "p(dim). A 9B Qwen distillation shipped alongside the headline checkpoints, and *MiMo-V2.6-Flash-RL* is published on Hugging Face as a distinct RL post-training checkpoint."
+    },
+    {
+      "delay": "2",
+      "tag": "p(tag). License",
+      "body": "p(dim). The V2.6 series is described as open-sourced; secondary technical accounts report *MIT* on the headline checkpoints. Open weights — not open training data."
+    }
+  ],
+
+  "footer_disclaimer": "p(disclaimer). An independent, unofficial reference site. Not affiliated with Xiaomi. Release dates and specs follow Xiaomi’s official release log, model pages and technical reports; a small number of details (e.g. the MIT license) come from credible secondary accounts and are labeled as such in the text."
+}

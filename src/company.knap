@@ -1,0 +1,222 @@
+{# company.knap — Xiaomi company history. Islands (`== … ==`) carry the page
+   frame; seams render data/company.json fields as Textile. Timeline items,
+   revenue bars and cards loop; item chrome (dates, pills, CTA) interpolates raw. #}
+==
+<div class="progress"></div>
+
+<nav class="nav">
+  <a class="brand" href="index.html">
+    <span class="brand-mark"></span>
+    <span>MiMo-V2.6<small>UNOFFICIAL ARCHIVE</small></span>
+  </a>
+  <button class="nav-burger">MENU</button>
+  <div class="nav-links">
+    <a href="index.html">Overview</a>
+    <a href="company.html" class="active">Company</a>
+    <a href="models.html">Models</a>
+    <a href="benchmarks.html">Benchmarks</a>
+    <a class="nav-cta" href="https://arxiv.org/html/2610.11959v1" target="_blank" rel="noopener">Tech Report</a>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="grid-bg"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>Chapter I — The company</p>
+    <h1 class="h-hero" data-reveal>Born with<br>the <span class="accent-word">fans</span></h1>
+==
+
+{{ head_lede }}
+
+==
+    <div class="head-meta" data-reveal data-delay="2">
+      <span class="chip hot">Founded 6 Apr 2010</span>
+      <span class="chip">Beijing, China</span>
+      <span class="chip">HKEX : 1810</span>
+      <span class="chip">Lei Jun &amp; 7 co-founders</span>
+      <span class="chip">43,688 employees (2024)</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 01 ORIGINS ============ -->
+<section class="section">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>01 — Origins</p>
+    <div class="split">
+      <div class="sticky-side" data-reveal>
+        <h2 class="h2">Software first,<br>hardware second</h2>
+==
+
+{{ origins_quote_src }}
+
+==
+      </div>
+      <div class="stack-lg" data-reveal data-delay="1">
+==
+
+{{ origins_lede }}
+
+{{ origins_dim }}
+
+{{ origins_callout }}
+
+==
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 TIMELINE ============ -->
+<section class="section paper">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>02 — Chronology</p>
+    <h2 class="h2" data-reveal>Sixteen years,<br>four acts</h2>
+==
+
+{{ chrono_lede }}
+
+==
+    <div class="timeline">
+==
+{% for i in timeline %}
+==
+      <div class="t-item {{ i.cls }}" data-reveal>
+        <div class="t-date">{{ i.date }}</div>
+==
+
+{{ i.title }}
+
+{{ i.body }}
+
+==
+{% for p in i.pills %}
+        <span class="pill">{{ p }}</span>
+{% endfor %}
+{% if i.cta_html %}
+        {{ i.cta_html }}
+{% endif %}
+      </div>
+==
+{% endfor %}
+==
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 SCALE ============ -->
+<section class="section">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>03 — Scale</p>
+    <h2 class="h2" data-reveal>The numbers<br>behind the bet</h2>
+==
+
+{{ scale_lede }}
+
+==
+    <div class="bars" data-reveal>
+==
+{% for b in revenue_bars %}
+==
+      <div class="bar-row"><div class="bar-head"><span class="bar-name {{ b.name_cls }}">{{ b.name }}</span><span class="bar-val {{ b.val_cls }}">{{ b.val }}</span></div><div class="bar-track"><div class="bar-fill {{ b.fill }}" data-w="{{ b.w }}"></div></div></div>
+==
+{% endfor %}
+==
+    </div>
+
+    <div class="stat-band" style="margin-top:52px" data-reveal>
+      <div><div class="num">¥<span class="counter" data-target="365.9" data-decimals="1">0</span><span class="unit">B</span></div><div class="lbl">2024 revenue<br>record</div></div>
+      <div><div class="num"><span class="counter" data-target="43688">0</span></div><div class="lbl">Full-time employees<br>year-end 2024</div></div>
+      <div><div class="num"><span class="counter" data-target="21190">0</span></div><div class="lbl">In R&amp;D<br>(2024)</div></div>
+      <div><div class="num"><span class="counter" data-target="136854">0</span></div><div class="lbl">SU7-series deliveries<br>in 2024</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 THE AI TURN ============ -->
+<section class="section paper">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>04 — The AI turn</p>
+    <div class="split">
+      <div class="sticky-side" data-reveal>
+        <h2 class="h2">From computer<br>vision to<br><span class="accent-word">foundation models</span></h2>
+      </div>
+      <div class="stack-lg" data-reveal data-delay="1">
+==
+
+{{ aiturn_lede }}
+
+{{ aiturn_dim }}
+
+{{ aiturn_callout }}
+
+==
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-top:56px">
+==
+{% for c in aiturn_cards %}
+==
+      <div class="card" data-reveal data-delay="{{ c.delay }}">
+==
+
+{{ c.tag }}
+
+{{ c.title }}
+
+{{ c.body }}
+
+==
+      </div>
+==
+{% endfor %}
+==
+    </div>
+
+    <div class="hero-actions" style="margin-top:52px;margin-bottom:0" data-reveal>
+      <a class="btn btn-primary" href="models.html">The MiMo model history →</a>
+      <a class="btn btn-ghost" href="benchmarks.html" style="border-color:var(--line-light);color:var(--ink-text)">How V2.6 scores</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="shell">
+    <div class="footer-grid">
+      <div>
+        <h4 class="h4">MiMo-V2.6 Archive</h4>
+==
+
+{{ footer_disclaimer }}
+
+==
+      </div>
+      <div>
+        <h4 class="h4">Explore</h4>
+        <a href="index.html">Overview</a>
+        <a href="company.html">Company history</a>
+        <a href="models.html">Model history</a>
+        <a href="benchmarks.html">Benchmarks &amp; reception</a>
+      </div>
+      <div>
+        <h4 class="h4">Key sources</h4>
+        <a href="https://news.crunchbase.com/startups/rise-global-expansion-xiaomi/" target="_blank" rel="noopener">Crunchbase — Xiaomi’s rise</a>
+        <a href="https://techcrunch.com/2018/07/09/xiaomi-hong-kong-ipo/" target="_blank" rel="noopener">TechCrunch — IPO day</a>
+        <a href="https://www.cnbc.com/2024/03/12/xiaomi-is-set-to-launch-its-su7-electric-car-on-march-28.html" target="_blank" rel="noopener">CNBC — SU7 launch</a>
+        <a href="https://en.jiemian.com/article/12172340.html" target="_blank" rel="noopener">Jiemian — GPU cluster report</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> MiMo-V2.6 Archive — fan reference project</span>
+      <span>Chapter I · The company</span>
+    </div>
+  </div>
+</footer>
+==

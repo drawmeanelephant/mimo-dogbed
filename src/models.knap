@@ -1,0 +1,232 @@
+{# models.knap — MiMo model history page. Islands (`== … ==`) carry the page
+   frame; seams render data/models.json fields as Textile. Timeline items loop;
+   item chrome (dates, pills, CTA) interpolates raw. #}
+==
+<div class="progress"></div>
+
+<nav class="nav">
+  <a class="brand" href="index.html">
+    <span class="brand-mark"></span>
+    <span>MiMo-V2.6<small>UNOFFICIAL ARCHIVE</small></span>
+  </a>
+  <button class="nav-burger">MENU</button>
+  <div class="nav-links">
+    <a href="index.html">Overview</a>
+    <a href="company.html">Company</a>
+    <a href="models.html" class="active">Models</a>
+    <a href="benchmarks.html">Benchmarks</a>
+    <a class="nav-cta" href="https://arxiv.org/html/2610.11959v1" target="_blank" rel="noopener">Tech Report</a>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="grid-bg"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>Chapter II — The models</p>
+    <h1 class="h-hero" data-reveal>Eighteen<br>months of<br><span class="accent-word">MiMo</span></h1>
+==
+
+{{ head_lede }}
+
+==
+    <div class="head-meta" data-reveal data-delay="2">
+      <span class="chip hot">Apr 2025 → Sep 2026</span>
+      <span class="chip">4 generations</span>
+      <span class="chip">Xiaomi LLM-Core / MiMo Team</span>
+      <span class="chip">Open checkpoints since day one</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 01 CHRONOLOGY ============ -->
+<section class="section">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>01 — Chronology</p>
+    <h2 class="h2" data-reveal>Every release,<br>in order</h2>
+    <div class="timeline" style="margin-top:52px">
+==
+{% for i in timeline %}
+==
+      <div class="t-item {{ i.cls }}" data-reveal>
+        <div class="t-date">{{ i.date }}</div>
+==
+
+{{ i.title }}
+
+{{ i.body }}
+
+==
+{% for p in i.pills %}
+        <span class="pill">{{ p }}</span>
+{% endfor %}
+{% if i.cta_html %}
+        {{ i.cta_html }}
+{% endif %}
+      </div>
+==
+{% endfor %}
+==
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 THE SEED — MiMo-7B ============ -->
+<section class="section paper">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>02 — Generation 01 · MiMo-7B</p>
+    <div class="split">
+      <div class="sticky-side" data-reveal>
+        <h2 class="h2">Small model,<br>big <span class="accent-word">bet</span> on RL</h2>
+==
+
+{{ seed_quote_src }}
+
+==
+      </div>
+      <div class="stack-lg" data-reveal data-delay="1">
+==
+
+{{ seed_lede }}
+
+{{ seed_dim }}
+
+==
+        <div class="table-wrap">
+==
+
+{{ seed_checkpoints }}
+
+==
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 ARCHITECTURE ============ -->
+<section class="section">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>03 — How the family is built</p>
+    <h2 class="h2" data-reveal>Four ideas the<br>lineage keeps</h2>
+==
+
+{{ arch_lede }}
+
+==
+    <div class="grid-2">
+==
+{% for c in arch_cards %}
+==
+      <div class="card" data-reveal data-delay="{{ c.delay }}">
+==
+
+{{ c.tag }}
+
+{{ c.title }}
+
+{{ c.body }}
+
+==
+      </div>
+==
+{% endfor %}
+==
+    </div>
+
+    <div class="callout" style="margin-top:34px" data-reveal>
+      <strong>RL economics, for the curious.</strong> Xiaomi’s technical report puts the V2.6 RL post-training
+      bill at <strong>$2.6M (Pro)</strong> and <strong>$0.9M (Flash)</strong> — runs of 1,568 prompts per step
+      with batches of roughly 2.7–3.7B tokens, streamed at
+      <a class="flame" href="https://mimo.xiaomi.com/rl/" target="_blank" rel="noopener">mimo.xiaomi.com/rl</a>.
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 SPEC TABLE ============ -->
+<section class="section paper">
+  <div class="grid-bg"></div>
+  <div class="shell">
+    <p class="chapter-label" data-reveal>04 — Cross-generation specs</p>
+    <h2 class="h2" data-reveal>The family,<br>side by side</h2>
+==
+
+{{ specs_lede }}
+
+==
+    <div class="table-wrap" data-reveal>
+==
+
+{{ family_table }}
+
+==
+    </div>
+
+    <div class="grid-3" style="margin-top:34px">
+==
+{% for c in note_cards %}
+==
+      <div class="card" data-reveal data-delay="{{ c.delay }}">
+==
+
+{{ c.tag }}
+
+{% if c.title %}
+
+{{ c.title }}
+
+{% endif %}
+
+{{ c.body }}
+
+==
+      </div>
+==
+{% endfor %}
+==
+    </div>
+
+    <div class="hero-actions" style="margin-top:52px;margin-bottom:0" data-reveal>
+      <a class="btn btn-primary" href="benchmarks.html">How V2.6 scores →</a>
+      <a class="btn btn-ghost" href="company.html" style="border-color:var(--line-light);color:var(--ink-text)">The company behind it</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="shell">
+    <div class="footer-grid">
+      <div>
+        <h4 class="h4">MiMo-V2.6 Archive</h4>
+==
+
+{{ footer_disclaimer }}
+
+==
+      </div>
+      <div>
+        <h4 class="h4">Explore</h4>
+        <a href="index.html">Overview</a>
+        <a href="company.html">Company history</a>
+        <a href="models.html">Model history</a>
+        <a href="benchmarks.html">Benchmarks &amp; reception</a>
+      </div>
+      <div>
+        <h4 class="h4">Primary sources</h4>
+        <a href="https://mimo.mi.com/docs/en-US/updates/model" target="_blank" rel="noopener">MiMo model release log</a>
+        <a href="https://arxiv.org/abs/2505.07608" target="_blank" rel="noopener">MiMo-7B paper (arXiv)</a>
+        <a href="https://arxiv.org/html/2601.02780v2" target="_blank" rel="noopener">V2-Flash technical report</a>
+        <a href="https://github.com/XiaomiMiMo/MiMo" target="_blank" rel="noopener">XiaomiMiMo on GitHub</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> MiMo-V2.6 Archive — fan reference project</span>
+      <span>Chapter II · The models</span>
+    </div>
+  </div>
+</footer>
+==

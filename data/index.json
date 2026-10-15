@@ -1,0 +1,96 @@
+{
+  "hero_sub": "p(hero-sub). Xiaomi’s flagship open-weight omnimodal model family: *1.02 trillion* parameters, *42 billion* active, a *million tokens* of context — and weights you can download. This is the story of the company and the models that got here.",
+
+  "release_lede": "p(lede). On 21–22 September 2026, Xiaomi’s MiMo team published the V2.6 series: a flagship *MiMo-V2.6-Pro* and an efficiency-first *MiMo-V2.6-Flash*. Both accept text, images, video and audio natively — one architecture, not bolted-on adapters — and both read up to a million tokens in a single context.",
+  "release_dim": "p(dim). The release is open-weight (reported under the MIT license), served through Xiaomi’s API platform at %(mono flame)api.xiaomimimo.com%, mirrored on Hugging Face, and immediately usable with popular coding agents. Within a day of launch, Artificial Analysis listed Pro as the highest-ranked open-weight model on its intelligence index.",
+  "release_callout": "p(callout). *Names to keep straight.* “MiMo-2.6” and “MiMo-V2.6” are the same release spelled two ways. Flash at 309B total / 15B active deliberately echoes MiMo-V2-Flash of December 2025 — same shape, very different generation.",
+
+  "release_cards": [
+    {
+      "delay": "",
+      "tag": "p(tag). Flagship · complex, long-horizon work",
+      "title": "h3(h3). MiMo-V2.6-Pro",
+      "desc": "p(dim). A trillion-scale sparse mixture-of-experts built for agentic coding, deep research and multi-step tool use. Xiaomi reports the strongest open-weight reasoning score in its class.",
+      "spec": "|(mono-cell faint). TOTAL PARAMS |(mono-cell). 1.02T (sparse MoE) |\n|(mono-cell faint). ACTIVE PARAMS |(mono-cell). 42B per token |\n|(mono-cell faint). CONTEXT |(mono-cell). 1,000,000 tokens |\n|(mono-cell faint). MAX OUTPUT |(mono-cell). 128K tokens |\n|(mono-cell faint). INPUT / OUTPUT |(mono-cell). $0.435 / $0.87 per 1M |\n|(mono-cell faint). CACHE HIT |(mono-cell). $0.0036 per 1M |"
+    },
+    {
+      "delay": "1",
+      "tag": "p(tag). Efficiency · the everyday workhorse",
+      "title": "h3(h3). MiMo-V2.6-Flash",
+      "desc": "p(dim). The 309B / 15B-active shape, evolved: omnimodal input, 1M context and near-frontier coding ability at a fraction of the price. A *Pro-UltraSpeed* serving tier trades price for up to 20× faster inference.",
+      "spec": "|(mono-cell faint). TOTAL PARAMS |(mono-cell). 309B (sparse MoE) |\n|(mono-cell faint). ACTIVE PARAMS |(mono-cell). 15B per token |\n|(mono-cell faint). CONTEXT |(mono-cell). 1,000,000 tokens |\n|(mono-cell faint). MAX OUTPUT |(mono-cell). 128K tokens |\n|(mono-cell faint). INPUT / OUTPUT |(mono-cell). $0.14 / $0.28 per 1M |\n|(mono-cell faint). CACHE HIT |(mono-cell). $0.0028 per 1M |"
+    }
+  ],
+
+  "omni_lede": "p(lede). V2.6 reads the world the way an agent meets it: a terminal transcript, a screenshot of the bug, a screen recording of the crash, and a voice note explaining what should happen.",
+  "omni_dim": "p(dim). Multimodality arrived in the family with V2.5 in April 2026, which grafted in-house visual and audio encoders onto the V2-Flash language backbone. In V2.6, both the Pro and Flash tiers take text, image, video and audio input natively, with text output — and the context window stretches to *1M tokens*, enough for entire repositories and long tool traces.",
+  "omni_callout": "p(callout). *Verified capability, not verified scores.* Audio and video input are documented on Xiaomi’s model pages and in the technical report. Specific MMMU / video / audio benchmark numbers for V2.6 are not part of the public record this site could verify.",
+
+  "modalities": [
+    { "glyph": "Tt", "name": "Text", "desc": "Reasoning, code, tool use, 128K max output" },
+    { "glyph": "◑", "name": "Image", "desc": "Screenshots, diagrams, charts, UI states" },
+    { "glyph": "▶", "name": "Video", "desc": "Screen recordings, long visual sequences" },
+    { "glyph": "∿", "name": "Audio", "desc": "Speech and sound, in the same context" }
+  ],
+
+  "why_lede": "p(lede reveal d1){margin-bottom:52px}. The V2.6 launch hit three notes at once: competitiveness with closed frontier models, prices roughly an order of magnitude below them, and a transparency habit unusual at this scale.",
+
+  "why_cards": [
+    {
+      "delay": "",
+      "tag": "p(tag). Price",
+      "title": "h3(h3). A dollar goes ~15× further",
+      "body": "p(dim). On Artificial Analysis’ own accounting, MiMo-V2.6-Pro completed an intelligence-index task at *$0.13* versus *$2.00* for Kimi K3 — with a higher index score (46 vs 44)."
+    },
+    {
+      "delay": "1",
+      "tag": "p(tag). Openness",
+      "title": "h3(h3). Weights on Hugging Face",
+      "body": "p(dim). The series is open-sourced — checkpoints including %(mono flame)MiMo-V2.6-Flash-RL% — reported under MIT, alongside a 9B Qwen distillation. Open weights, though not open training data."
+    },
+    {
+      "delay": "2",
+      "tag": "p(tag). Transparency",
+      "title": "h3(h3). RL training, live-streamed",
+      "body": "p(dim). Xiaomi published a live post-training dashboard for both runs — a 563-point Hacker News moment — disclosing the $2.6M / $0.9M RL budgets and the setbacks, not just the wins."
+    }
+  ],
+
+  "quote_tag": "p(tag). The headline claim",
+  "quote_text": "p(quote). “The strongest open-source model on the Artificial Analysis Intelligence Index.”",
+  "quote_src": "p(quote-src). Xiaomi, “Introducing MiMo-V2.6 series” — 46.32 vs Kimi K3 and Qwen3.8 Max",
+
+  "indep_tag": "p(tag). The independent read",
+  "indep_body": "p(dim){font-size:17px}. Artificial Analysis itself displays the score rounded to *46* — top of the open-weight field in that snapshot (ahead of GLM-5.3 at 45 and Kimi K3 at 44), but below closed leaders such as Claude Fable 5.1 at 53. “Best open-weight” is the accurate claim; “best overall” is not.",
+
+  "lin_lede": "p(lede reveal d1){margin-bottom:56px}. Four generations in roughly eighteen months — each one a distinct bet on what a model should be good at.",
+
+  "lineage": [
+    {
+      "cls": "", "delay": "1", "yr": "APR 2025", "card_style": "",
+      "tag": "p(tag). Gen 01",
+      "title": "h4(h4). MiMo-7B",
+      "desc": "p(dim){font-size:14.5px}. A dense 7B reasoning model trained on 25T tokens, with verifiable RL on 130K math & code problems."
+    },
+    {
+      "cls": "", "delay": "2", "yr": "DEC 2025", "card_style": "",
+      "tag": "p(tag). Gen 02",
+      "title": "h4(h4). V2-Flash",
+      "desc": "p(dim){font-size:14.5px}. 309B/15B sparse MoE, hybrid sliding-window attention, MTP decoding — built for speed and agents."
+    },
+    {
+      "cls": "", "delay": "3", "yr": "MAR–APR 2026", "card_style": "",
+      "tag": "p(tag). Gen 03",
+      "title": "h4(h4). V2-Pro → V2.5",
+      "desc": "p(dim){font-size:14.5px}. A 1T/42B agent flagship (ex-“Hunter Alpha”), then native vision & audio encoders and 1M context."
+    },
+    {
+      "cls": "now", "delay": "3", "yr": "SEP 2026", "card_style": " style=\"border-color:rgba(180,83,10,.45)\"",
+      "tag": "p(tag). Gen 04 — now",
+      "title": "h4(h4). V2.6 Pro & Flash",
+      "desc": "p(dim){font-size:14.5px}. Full omnimodal input on both tiers, open weights, frontier-adjacent coding, record-low task pricing."
+    }
+  ],
+
+  "footer_disclaimer": "p(disclaimer). An independent, unofficial reference site about Xiaomi’s MiMo model family. Not affiliated with, endorsed by, or produced by Xiaomi. Figures marked company-reported come from Xiaomi’s own pages and technical reports; independent figures come from Artificial Analysis and other cited third parties. See the benchmarks page for full sources and caveats."
+}

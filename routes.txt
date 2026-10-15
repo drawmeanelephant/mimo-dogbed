@@ -1,0 +1,8 @@
+# routes — one line per page: name<TAB>page title
+# name maps to src/name.knap + data/name.json -> site/name.html.
+# To add a page: a line here, a src/name.knap (start from a copy of an
+# existing page's frame), and a data/name.json with the fields it reads.
+index	MiMo-V2.6 — The Open Frontier | Unofficial Reference
+company	The Company — Xiaomi & the road to MiMo | MiMo-V2.6 Archive
+models	Model History — MiMo 7B to V2.6 | MiMo-V2.6 Archive
+benchmarks	Benchmarks & Reception — MiMo-V2.6 | MiMo-V2.6 Archive

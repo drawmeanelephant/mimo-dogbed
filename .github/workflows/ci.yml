@@ -1,0 +1,33 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  site-repro:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # dogbed is public: build the compiler from source, then rebuild the site
+      # with exactly that binary. The gate is the last step — a red build means
+      # one thing: you forgot to rebuild site/ before committing.
+      - uses: actions/checkout@v4
+        with:
+          repository: drawmeanelephant/dogbed
+          path: dogbed
+
+      - uses: mlugg/setup-zig@v2
+        with:
+          version: 0.17.0
+
+      - name: Build dogbed
+        run: zig build
+        working-directory: dogbed
+
+      - name: Rebuild the site
+        run: DOGBED="$GITHUB_WORKSPACE/dogbed/zig-out/bin/dogbed" sh build.sh
+
+      - name: Fail if committed site/ is stale
+        run: git diff --exit-code site/

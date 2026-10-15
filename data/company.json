@@ -1,0 +1,108 @@
+{
+  "head_lede": "p(lede reveal d1). Xiaomi was founded in Beijing on 6 April 2010 — not with a phone, but with *MIUI*, a community-built Android skin. Sixteen years later, that same company streams live reinforcement-learning dashboards for trillion-parameter models. The thread connecting both: build in public, ship fast, let the users in.",
+
+  "origins_quote_src": "p(quote-src). MIUI launched 16 Aug 2010 — one year before the Mi 1",
+  "origins_lede": "p(lede). Lei Jun assembled a founding group of eight — Lei Jun, Lin Bin, Li Wanqiang, Zhou Guangping, Huang Jiangji, Liu De, Hong Feng and Wang Chuan — and started with firmware. MIUI users filed bug reports, voted on features and talked directly to engineers; the “Mi Fan” community became the company’s distribution channel and its focus group.",
+  "origins_dim": "p(dim). The *Mi 1* arrived on 16 August 2011: flagship-class specs at roughly ¥1,999, sold online at near-cost. The pattern — high specs, thin margins, direct sales, community feedback loops — defined everything that followed, from the *Redmi* value line (2013) to the India launch with Flipkart (July 2014) to the premium *Mi Note* (January 2015).",
+  "origins_callout": "p(callout). *About the slogan.* “Just for fans” appears on Xiaomi’s official About page. “Born for fans” — used across this site — is a fan-site paraphrase of that ethos, not verified official wording.",
+
+  "chrono_lede": "p(lede reveal d1){margin-bottom:52px}. A phone company, an ecosystem company, a car company, an AI company — stacked on top of each other.",
+  "timeline": [
+    {
+      "cls": "",
+      "date": "6 April 2010",
+      "title": "h3(h3). Xiaomi is founded in Beijing",
+      "body": "Eight co-founders, led by Lei Jun. The name “Xiaomi” — millet — nods to Buddhist grain-of-rice simplicity: start small.",
+      "pills": ["Act I · The phone years"]
+    },
+    {
+      "cls": "",
+      "date": "16 Aug 2010 → 16 Aug 2011",
+      "title": "h3(h3). MIUI, then the Mi 1",
+      "body": "MIUI builds the community first. The Mi 1 follows exactly one year later, pairing MIUI with Android at a disruptive price.",
+      "pills": []
+    },
+    {
+      "cls": "",
+      "date": "2013 – 2015",
+      "title": "h3(h3). Redmi, India, Mi Note",
+      "body": "Redmi extends the value playbook down-market; India (July 2014, Mi 3 via Flipkart) becomes the central overseas market; Mi Note pushes into premium phablets.",
+      "pills": []
+    },
+    {
+      "cls": "",
+      "date": "25 Oct 2016",
+      "title": "h3(h3). Mi MIX: the design statement",
+      "body": "A near-bezel-less concept phone designed with Philippe Starck — 6.4″ display covering ~91.3% of the front. Xiaomi announces itself as an industrial-design player, not only a price player.",
+      "pills": ["Act II · The ecosystem"]
+    },
+    {
+      "cls": "",
+      "date": "9 July 2018",
+      "title": "h3(h3). IPO on the Hong Kong Stock Exchange",
+      "body": "Listed under *1810* — the founding date — priced at HK$17 per share, raising roughly US$4.7B at a ~US$54B valuation. 2018 closes with RMB 174.9B revenue and 16,683 employees.",
+      "pills": []
+    },
+    {
+      "cls": "",
+      "date": "17 Oct 2023 → 28 Mar 2024",
+      "title": "h3(h3). HyperOS and the SU7",
+      "body": "HyperOS replaces MIUI as the “Human × Car × Home” platform. The SU7 electric sedan is revealed 28 Dec 2023 and commercially launched 28 Mar 2024 — 136,854 SU7-series deliveries in its first year.",
+      "pills": ["Act III · The car"]
+    },
+    {
+      "cls": "",
+      "date": "Oct 2024 → 2025",
+      "title": "h3(h3). HyperOS 2 puts AI in the OS",
+      "body": "HyperCore, HyperConnect and *HyperAI* — AI framed as an operating-system layer across devices, in collaboration with Google Gemini among others. Xiaomi commits RMB 200B to core-technology R&D over five years.",
+      "pills": ["Act IV · The models"]
+    },
+    {
+      "cls": "hot",
+      "date": "19 Mar 2026 → 22 Sep 2026",
+      "title": "h3(h3). RMB 60B into AI — and MiMo-V2.6",
+      "body": "Lei Jun announces at least RMB 60 billion (~US$8.7B) of AI investment over three years. Six months later the MiMo team releases V2.6 — open-weight, omnimodal, trillion-scale.",
+      "pills": [],
+      "cta_html": "<a class=\"btn btn-primary\" href=\"models.html\" style=\"margin-top:18px\">Follow the model history →</a>"
+    }
+  ],
+
+  "scale_lede": "p(lede reveal d1){margin-bottom:52px}. Revenue in RMB billions (annual reports & results). The dip of 2022–23 is the global handset slump; 2024 is the recovery plus the first year of cars.",
+  "revenue_bars": [
+    { "name": "2017", "name_cls": "", "val": "¥114.6B", "val_cls": "", "w": "31%", "fill": "" },
+    { "name": "2018 · IPO year", "name_cls": "", "val": "¥174.9B", "val_cls": "", "w": "48%", "fill": "" },
+    { "name": "2019", "name_cls": "", "val": "¥205.8B", "val_cls": "", "w": "56%", "fill": "" },
+    { "name": "2020", "name_cls": "", "val": "¥245.9B", "val_cls": "", "w": "67%", "fill": "" },
+    { "name": "2021", "name_cls": "", "val": "¥328.3B", "val_cls": "", "w": "90%", "fill": "" },
+    { "name": "2022", "name_cls": "", "val": "¥280.0B", "val_cls": "", "w": "77%", "fill": "" },
+    { "name": "2023", "name_cls": "", "val": "¥271.0B", "val_cls": "", "w": "74%", "fill": "" },
+    { "name": "2024 · record year", "name_cls": "", "val": "¥365.9B", "val_cls": "", "w": "100%", "fill": "" }
+  ],
+
+  "aiturn_lede": "p(lede). Xiaomi’s AI work is older than its AI branding. The company has fielded an AI team since *2016* — computer vision, acoustics, speech, NLP, autonomous driving. A dedicated large-model team followed in *April 2023*, first under the *MiLM* name (MiLM-6B was reported in 2023–24).",
+  "aiturn_dim": "p(dim). By December 2024, Jiemian reported Xiaomi building a ~10,000-GPU cluster — the large-model team reportedly starting with access to 6,500 GPUs — with Lei Jun closely involved. Xiaomi had not commented at the time, so treat the cluster size as reported, not announced.",
+  "aiturn_callout": "p(callout). *Two team names, one effort.* Research papers credit the “Xiaomi LLM-Core Team”; model pages say “Xiaomi MiMo Team”. Both refer to Xiaomi’s in-house foundation-model group.",
+
+  "aiturn_cards": [
+    {
+      "delay": "",
+      "tag": "p(tag). 2025",
+      "title": "h3(h3). ¥200B core-tech R&D",
+      "body": "p(dim). A five-year commitment across chip, OS, AI and hardware — the broad envelope within which MiMo is funded."
+    },
+    {
+      "delay": "1",
+      "tag": "p(tag). 19 Mar 2026",
+      "title": "h3(h3). ¥60B for AI, three years",
+      "body": "p(dim). Lei Jun’s AI-specific pledge (~US$8.7B): compute, models and the HyperAI product layer together."
+    },
+    {
+      "delay": "2",
+      "tag": "p(tag). Product strategy",
+      "title": "h3(h3). Human × Car × Home",
+      "body": "p(dim). Models are not a chat-app bet. They are meant to power HyperOS across phones, the SU7 fleet and the Mi Home ecosystem — with independent third-party models like Gemini in the mix too."
+    }
+  ],
+
+  "footer_disclaimer": "p(disclaimer). An independent, unofficial reference site about Xiaomi’s MiMo model family. Not affiliated with, endorsed by, or produced by Xiaomi. Financial and headcount figures come from Xiaomi’s annual reports and results as surfaced in public sources; some investor-relations PDFs could not be verified line-by-line. See the benchmarks page for full sources."
+}
