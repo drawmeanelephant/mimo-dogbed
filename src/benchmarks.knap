@@ -296,22 +296,18 @@
     <div class="card" data-reveal>
       <p class="tag">Primary — Xiaomi &amp; research</p>
       <ul class="sources" style="padding-left:18px;margin:8px 0 0">
-==
 {% for s in sources_primary %}
         <li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }}</a></li>
 {% endfor %}
-==
       </ul>
     </div>
 
     <div class="card" data-reveal style="margin-top:22px">
       <p class="tag">Independent &amp; reporting</p>
       <ul class="sources" style="padding-left:18px;margin:8px 0 0">
-==
 {% for s in sources_indep %}
         <li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }}</a></li>
 {% endfor %}
-==
       </ul>
     </div>
   </div>
