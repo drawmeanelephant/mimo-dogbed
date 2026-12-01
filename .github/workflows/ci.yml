@@ -18,7 +18,7 @@ jobs:
           repository: drawmeanelephant/dogbed
           path: dogbed
 
-      - uses: mlugg/setup-zig@v2
+      - uses: drawmeanelephant/zig-zouave@7bd656ed5e3e38945d4c494a28bef15496aabc1b
         with:
           version: 0.17.0
 
